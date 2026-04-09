@@ -1,0 +1,11 @@
+name: iot-crash-dispatch
+version: 1.0.0
+description: An environment where an AI agent analyzes smartphone telemetry (speed, G-force) to detect vehicle accidents and dispatch emergency services.
+author: Solo Warrior
+tasks:
+  - id: easy_telemetry
+    description: Detect a high-speed, high-impact severe crash.
+  - id: medium_telemetry
+    description: Ignore a dropped phone at walking speed (false alarm).
+  - id: hard_telemetry
+    description: Analyze a high-speed hard braking event with no impact (near-miss vs actual crash).
